@@ -1,7 +1,7 @@
 
-Job Title – Remote Software Engineer
+Job Title – Remote Software Engineer and Data engineer
 
-MeetFriends.pro is an AI-powered social networking platform. Alongside our own product development, we provide software development outsourcing services to US-based clients. We help businesses build web applications, integrate AI solutions, and expand their engineering teams. As our client base grows, we're looking for experienced software engineers to join our remote team.
+MeetFriends.pro is an AI-powered social networking platform. Alongside our own product development, we provide software development outsourcing services to US-based clients. We help businesses build web applications, integrate AI solutions, and expand their engineering teams. As our client base continues to grow, our US-based developers are managing multiple jobs and have increasingly busy schedules. We're looking for experienced software engineers and DATA engineers to join our remote team and help support our growing workload.
 
 Responsibilities
 - Conduct technical interviews with US-based developer's Identity.
